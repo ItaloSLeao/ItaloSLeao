@@ -10,12 +10,12 @@ Computer Science student at **UESB**.
 
 ### Projects
 
-- **LLM Fine-tuning** — Structured review analysis.
-- **Food Image Classification** — Computer vision and deep learning.
-- **Multimodal Feedback API** — Automated feedback processing.
-- **Real-time Event Platform** — Event management and live communication.
-- **Semantic FAQ Search** — Natural language search.
-- **Robocode Bot** — KNN and KD-Trees.
+- **LLM Fine-tuning** - Structured review analysis.
+- **Food Image Classification** - Computer vision and deep learning.
+- **Multimodal Feedback API** - Automated feedback processing.
+- **Real-time Event Platform** - Event management and live communication.
+- **Semantic FAQ Search** - Natural language search.
+- **Robocode Bot** - KNN and KD-Trees.
 
 ### Stack
 
